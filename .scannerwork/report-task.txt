@@ -1,0 +1,6 @@
+projectKey=badcalc-react-hidden
+serverUrl=http://localhost:9000
+serverVersion=25.10.0.114319
+dashboardUrl=http://localhost:9000/dashboard?id=badcalc-react-hidden
+ceTaskId=1ccd08b0-1a48-4812-aef4-aa0de192c2ec
+ceTaskUrl=http://localhost:9000/api/ce/task?id=1ccd08b0-1a48-4812-aef4-aa0de192c2ec
